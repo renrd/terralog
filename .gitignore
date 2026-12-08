@@ -1,0 +1,30 @@
+﻿# Gradle / Android build outputs
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.bak
+
+# Kotlin
+.kotlin/
+
+# Signing / packages
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Local artifacts
+remote-catalog.json
+ui.xml
+video/
+*.mp4
